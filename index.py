@@ -25,7 +25,7 @@ def main():
 
 
 
-@app.route('/main')
+@app.route('/index')
 def home():
     random_left = random.randint(10, 80)
     random_right = random.randint(10, 80)
